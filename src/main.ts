@@ -29,7 +29,7 @@ const PL: P[] = [
 ]
 
 const $ = <E extends HTMLElement>(id: string) => document.getElementById(id) as E
-let lang: Lang = (localStorage.getItem('ars-lang') as Lang) || 'ja'
+let lang: Lang = (localStorage.getItem('ars-lang') as Lang) || 'en'
 const t = (k: keyof typeof T.ja) => T[lang][k]
 let current: P | null = null
 function applyLang() {
